@@ -1,0 +1,23 @@
+package com.example.demo.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.demo.models.registration;
+
+public interface registrationrepository extends JpaRepository<registration, Integer>{
+
+	void deleteByEmail(String email);
+
+	void deleteByMobilenumber(Long mobilenumber);
+
+	void deleteByUsername(String username);
+
+
+	registration findByEmail(String email);
+
+	registration findByMobilenumber(Long mobilenumber);
+
+	registration findByUsername(String username);
+	
+
+}
